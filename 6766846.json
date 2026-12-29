@@ -1,5 +1,18 @@
 [
-          {
+  {
+    "category": "Hindi Songs",
+    "movie": "Kasoor 2001 Hindi Movie Songs",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/post@main/au/1798536927736.jpg",
+    "songs": [
+    { "title": "Dil Mera Tod Diya Usne - Alka Yagnik", "id": "https://github.com/35mbstore/3mp/releases/download/3mp/Dil.Mera.Tod.Diya.Usne.-.Alka.Yagnik.mp3" },
+    { "title": "Kitni Bechain Hoke - Alka Yagnik, Udit Narayan", "id": "https://github.com/35mbstore/3mp/releases/download/3mp/Kitni.Bechain.Hoke.-.Alka.Yagnik.Udit.Narayan.mp3" },
+    { "title": "Kal Raat Ho Gayee - Alka Yagnik, Kumar Sanu", "id": "https://github.com/35mbstore/3mp/releases/download/3mp/Kal.Raat.Ho.Gayee.-.Alka.Yagnik.Kumar.Sanu.mp3" },
+    { "title": "Koi To Saathi Chahiye - Kumar Sanu", "id": "https://github.com/35mbstore/3mp/releases/download/3mp/Koi.To.Saathi.Chahiye.-.Kumar.Sanu.mp3" },
+    { "title": "Mohabbat Ho Na Jaye Dekha Jo Tumko - Alka Yagnik, Kumar Sanu", "id": "https://github.com/35mbstore/3mp/releases/download/3mp/Mohabbat.Ho.Na.Jaye.Dekha.Jo.Tumko.-.Alka.Yagnik.Kumar.Sanu.mp3" },
+    { "title": "Zindagi Ban Gaye Ho Tum - Alka Yagnik, Udit Narayan", "id": "https://github.com/35mbstore/3mp/releases/download/3mp/Zindagi.Ban.Gaye.Ho.Tum.-.Alka.Yagnik.Udit.Narayan.mp3" }
+    ]
+  },
+{
     "category": "Hindi 90s Songs",
     "movie": "Love 1991 Hindi MP3 Songs",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/post@main/au/1788119813649.jpg",
