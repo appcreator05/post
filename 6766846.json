@@ -1,4 +1,18 @@
 [
+    {
+    "category": "Hindi 90s Songs",
+    "movie": "Haqeeqat 1995 Hindi Movie Mp3 Songs",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/post@main/au/1798745569826.jpg",
+    "songs": [
+    { "title": "Akrakam Tuka Ta Sudesh Bhosle, Udit Narayan, Kavita Krishnamurthy", "id": "https://github.com/Appy105/1230/releases/download/1230/ha1.mp3" },
+    { "title": "Dil Ne Dil Se Iqrar Kiya Hariharan, Alka Yagnik", "id": "https://github.com/Appy105/1230/releases/download/1230/ha2.mp3" },
+    { "title": "Ek Ladki Hai Ek Ladka Hai Udit Narayan, Alka Yagnik", "id": "https://github.com/Appy105/1230/releases/download/1230/ha3.mp3" },
+    { "title": "Le Pappiyan Jhappiyan Kumar Sanu, Alka Yagnik", "id": "https://github.com/Appy105/1230/releases/download/1230/ha4.mp3" },
+    { "title": "Main Tera Dil Mein Saanson Mein Kumar Sanu, Alka Yagnik", "id": "https://github.com/Appy105/1230/releases/download/1230/ha5.mp3" },
+    { "title": "Mele Lage Hue Hai Haseenon Ke Kumar Sanu, Alka Yagnik", "id": "https://github.com/Appy105/1230/releases/download/1230/ha6.mp3" },
+    { "title": "O Jaane Jaan Main Haseen Kumar Sanu, Alka Yagnik", "id": "https://github.com/Appy105/1230/releases/download/1230/ha7.mp3" }
+    ]
+  },
   {
     "category": "Hindi Songs",
     "movie": "Kasoor 2001 Hindi Movie Songs",
